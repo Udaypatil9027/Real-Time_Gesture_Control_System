@@ -46,3 +46,33 @@ Follow these sequential terminal commands to initialize and run the system withi
 Open your terminal or PowerShell window and navigate into the project root directory:
 ```powershell
 cd C:\Users\Asus\OneDrive\Documents\GestureControlSystem
+
+###2. Create an Isolated Virtual Environment
+Generate a clean, local .venv environment block to isolate dependencies:
+
+python -m venv .venv
+
+
+###3. Activate the Environment Sandbox
+Wake up the isolated virtual environment runner:
+
+.venv\Scripts\Activate.ps1
+
+(Your terminal line will now display a (.venv) prefix, confirming activation is complete.)
+
+
+###4. Install Project Requirements
+Upgrade your package installer and run the dependency installation:
+
+pip install pip --upgrade
+pip install opencv-python mediapipe numpy pycaw comtypes
+
+
+###🎮 Execution Sequence
+To launch the system from a fresh, clean terminal, execute the following launch script:
+
+python app.py
+
+
+
+
